@@ -93,7 +93,7 @@ Mongo Document format with example Key and data shown
   "app": "nginx",
   "keyId": "{app,compositeApp,compositeAppVersion,project,}",
 
-  "data": : {
+  "data": {
     "metadata": {
       "name": "nginx",
     },
